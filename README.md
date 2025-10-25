@@ -108,9 +108,9 @@ Single interface for OpenAI, Anthropic, Google Gemini, and Ollama with streaming
 **[Package on GitHub](https://github.com/juanre/llmring) | [PyPI](https://pypi.org/project/llmring/)**
 
 **Skills included:**
-- `llmring` - Complete skill set (all 6+ skills)
-- `llmring-chat` - Basic chat completions
-- `llmring-streaming` - Streaming responses ⭐
+- `llmring` - Complete skill set (all 6 skills)
+- `llmring-chat` - Basic chat completions ⭐
+- `llmring-streaming` - Streaming responses
 - `llmring-tools` - Function calling and tool use
 - `llmring-structured` - JSON schema and typed responses
 - `llmring-lockfile` - Aliases, profiles, and configuration
@@ -225,7 +225,7 @@ Claude will automatically use the relevant skills to provide expert guidance!
 | `llmemory-multi-tenant` | SaaS patterns | `/plugin install llmemory-multi-tenant@juanre-ai-tools` |
 | `llmemory-rag` | Complete RAG systems | `/plugin install llmemory-rag@juanre-ai-tools` |
 
-### llmring (6+ skills)
+### llmring (6 skills)
 | Skill | Description | Install |
 |-------|-------------|---------|
 | `llmring` | All llmring skills | `/plugin install llmring@juanre-ai-tools` |
