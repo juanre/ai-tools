@@ -44,12 +44,16 @@ Production-ready async PostgreSQL with migrations, connection pooling, and schem
 **[Package on GitHub](https://github.com/juanre/pgdbm) | [PyPI](https://pypi.org/project/pgdbm/)**
 
 **Skills included:**
-- `pgdbm` - Complete skill set (all 5 skills)
+- `pgdbm` - Complete skill set (all 9 skills)
 - `pgdbm-choosing-pattern` - Decision guide for which pattern to use
 - `pgdbm-shared-pool` - Production pattern with connection pooling ⭐
 - `pgdbm-dual-mode` - Create portable database libraries
+- `pgdbm-standalone` - Standalone service pattern
 - `pgdbm-testing` - Test your database code
 - `pgdbm-usage` - Basic operations and queries
+- `pgdbm-core-api` - Complete API reference
+- `pgdbm-migrations-api` - Migrations API reference
+- `pgdbm-common-mistakes` - Common pitfalls and how to avoid them
 
 **When to use:** Building FastAPI apps, microservices, multi-tenant SaaS, or any production application needing PostgreSQL.
 
@@ -209,15 +213,19 @@ Claude will automatically use the relevant skills to provide expert guidance!
 
 ## Complete Skill List
 
-### pgdbm (5 skills)
+### pgdbm (9 skills)
 | Skill | Description | Install |
 |-------|-------------|---------|
 | `pgdbm` | All pgdbm skills | `/plugin install pgdbm@juanre-ai-tools` |
 | `pgdbm-choosing-pattern` | Choose the right pattern | `/plugin install pgdbm-choosing-pattern@juanre-ai-tools` |
 | `pgdbm-shared-pool` | Production connection pooling | `/plugin install pgdbm-shared-pool@juanre-ai-tools` |
 | `pgdbm-dual-mode` | Portable database libraries | `/plugin install pgdbm-dual-mode@juanre-ai-tools` |
+| `pgdbm-standalone` | Standalone service pattern | `/plugin install pgdbm-standalone@juanre-ai-tools` |
 | `pgdbm-testing` | Database testing patterns | `/plugin install pgdbm-testing@juanre-ai-tools` |
 | `pgdbm-usage` | Basic operations | `/plugin install pgdbm-usage@juanre-ai-tools` |
+| `pgdbm-core-api` | Complete API reference | `/plugin install pgdbm-core-api@juanre-ai-tools` |
+| `pgdbm-migrations-api` | Migrations API reference | `/plugin install pgdbm-migrations-api@juanre-ai-tools` |
+| `pgdbm-common-mistakes` | Common pitfalls to avoid | `/plugin install pgdbm-common-mistakes@juanre-ai-tools` |
 
 ### llmemory (5 skills)
 | Skill | Description | Install |
