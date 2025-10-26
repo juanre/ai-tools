@@ -1,8 +1,8 @@
-# AI Tools for Claude Code
+# AI Tools Plugin Marketplace  for Claude Code
 
-**Professional Python tools for AI development by [Juan Reyero](https://github.com/juanre)**
+**Python tools for AI development by [Juan Reyero](https://github.com/juanre)**
 
-High-quality, production-ready packages for databases, LLM integration, and document search. Each package includes multiple Claude Code skills providing expert guidance on best practices and patterns.
+Production-ready packages for databases, LLM integration, and document search. Each package includes multiple Claude Code skills providing guidance on best practices and patterns.
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 
@@ -292,17 +292,17 @@ Skills automatically guide you through best practices for each component!
 ## Why Use These Skills?
 
 ### Without Skills
-❌ Generic database advice  
-❌ You have to explain the package API  
-❌ May suggest outdated patterns  
-❌ No awareness of package-specific features  
+❌ Generic database advice
+❌ You have to explain the package API
+❌ May suggest outdated patterns
+❌ No awareness of package-specific features
 
 ### With Skills
-✅ Specific to pgdbm/llmemory/llmring APIs  
-✅ Production-tested patterns  
-✅ Common pitfalls documented  
-✅ Best practices built-in  
-✅ Automatically activated when relevant  
+✅ Specific to pgdbm/llmemory/llmring APIs
+✅ Production-tested patterns
+✅ Common pitfalls documented
+✅ Best practices built-in
+✅ Automatically activated when relevant
 
 ## Package Links
 
