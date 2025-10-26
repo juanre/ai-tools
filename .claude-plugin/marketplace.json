@@ -128,6 +128,78 @@
       "tags": ["pgdbm", "postgresql", "best-practices", "anti-patterns"]
     },
     {
+      "name": "llmemory",
+      "source": {
+        "source": "github",
+        "repo": "juanre/llmemory",
+        "path": ".claude/skills"
+      },
+      "description": "Complete llmemory skill set: SOTA RAG library with hybrid search (vector + BM25), query expansion (heuristic + LLM), reranking, query routing, contextual retrieval, and multi-tenant support. Use when building production RAG systems, semantic search, or document Q&A.",
+      "version": "1.0.0",
+      "category": "ai",
+      "tags": ["llmemory", "rag", "vector-search", "hybrid-search", "pgvector", "multi-tenant", "bundle"]
+    },
+    {
+      "name": "llmemory-basic-usage",
+      "source": {
+        "source": "github",
+        "repo": "juanre/llmemory",
+        "path": ".claude/skills/basic-usage"
+      },
+      "description": "Getting started with llmemory: installation, initialization, adding documents, search operations, document management. Start here for llmemory basics.",
+      "version": "1.0.0",
+      "category": "ai",
+      "tags": ["llmemory", "rag", "getting-started", "basics", "vector-search"]
+    },
+    {
+      "name": "llmemory-hybrid-search",
+      "source": {
+        "source": "github",
+        "repo": "juanre/llmemory",
+        "path": ".claude/skills/hybrid-search"
+      },
+      "description": "Hybrid search combining vector similarity and BM25 full-text search with Reciprocal Rank Fusion (RRF). Alpha tuning, HNSW configuration, search optimization.",
+      "version": "1.0.0",
+      "category": "ai",
+      "tags": ["llmemory", "rag", "hybrid-search", "vector-search", "bm25", "rrf"]
+    },
+    {
+      "name": "llmemory-multi-query",
+      "source": {
+        "source": "github",
+        "repo": "juanre/llmemory",
+        "path": ".claude/skills/multi-query"
+      },
+      "description": "Query expansion with heuristic and LLM-based variants for improved retrieval recall. Multi-query search with RRF fusion across query variants.",
+      "version": "1.0.0",
+      "category": "ai",
+      "tags": ["llmemory", "rag", "query-expansion", "multi-query", "recall"]
+    },
+    {
+      "name": "llmemory-multi-tenant",
+      "source": {
+        "source": "github",
+        "repo": "juanre/llmemory",
+        "path": ".claude/skills/multi-tenant"
+      },
+      "description": "Multi-tenant patterns with owner-based isolation for SaaS applications. Security implementation, FastAPI integration, workspace separation.",
+      "version": "1.0.0",
+      "category": "ai",
+      "tags": ["llmemory", "multi-tenant", "saas", "security", "isolation"]
+    },
+    {
+      "name": "llmemory-rag",
+      "source": {
+        "source": "github",
+        "repo": "juanre/llmemory",
+        "path": ".claude/skills/rag"
+      },
+      "description": "Building production RAG systems: document ingestion, hybrid search retrieval, query routing, reranking, prompt augmentation. Complete RAG pipeline patterns.",
+      "version": "1.0.0",
+      "category": "ai",
+      "tags": ["llmemory", "rag", "retrieval", "reranking", "production"]
+    },
+    {
       "name": "llmring",
       "source": {
         "source": "github",
