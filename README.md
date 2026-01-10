@@ -359,4 +359,4 @@ Thanks to:
 
 **Made with ❤️ for the AI development community**
 
-*Last updated: October 2025*
+*Last updated: January 2026*
